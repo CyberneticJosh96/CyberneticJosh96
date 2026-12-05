@@ -12,7 +12,7 @@ I'm the sole information security analyst at a regulated financial institution, 
 - Own security awareness and training
 - Cover blue team operations and support regulatory exam preparation
 
-My focus is **AI GRC engineering**: turning governance requirements into technical controls that actually run, and proving they work.
+My focus is *cybersecurity and AI engineering* with a GRC lens: building the technical controls that secure systems and AI, and proving they meet the requirements they're held to.
 
 ## Featured project
 
