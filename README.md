@@ -2,13 +2,13 @@
 
 <a href="https://www.linkedin.com/in/joshua-wilson-a270b9269/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-Security analyst working where AI meets governance. I build the controls that make AI agents accountable: non-human identity, least privilege, immutable evidence, and a trail that ties every action back to the agent that took it.
+Security analyst working where AI meets governance. I build the controls that make AI agents accountable: non human identity, least privilege, immutable evidence, and a trail that ties every action back to the agent that took it.
 
 ## What I do
 
 I'm the sole information security analyst at a regulated financial institution, where I:
 - Built the AI agent governance program on the NIST AI RMF (intake, risk assessment, design records, exception register)
-- Lead third-party risk management
+- Lead third party risk management
 - Own security awareness and training
 - Cover blue team operations and support regulatory exam preparation
 
